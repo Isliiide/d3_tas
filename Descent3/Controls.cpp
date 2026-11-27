@@ -1662,11 +1662,11 @@ void DoControllerWeapons(game_controls *controls) {
   if (fire_primary_count.value > 0 || fire_primary_time.value) {
     controls->fire_primary_down_state = true;
     controls->fire_primary_down_count = (int)fire_primary_count.value;
-    controls->fire_primary_down_time = fire_primary_time.value;
+	controls->fire_primary_down_time = fire_primary_time.value / get_slomo_factor(); //islide;
   }
   if (fire_secondary_count.value > 0 || fire_secondary_time.value) {
     controls->fire_secondary_down_count = (int)fire_secondary_count.value;
-    controls->fire_secondary_down_time = fire_secondary_time.value;
+	controls->fire_secondary_down_time = fire_secondary_time.value / get_slomo_factor(); //islide;
   }
 
   // Flare
