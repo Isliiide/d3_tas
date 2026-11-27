@@ -43,6 +43,10 @@ When playing a level, an automatic demo recording will trigger when the intro cu
 
 The afterburner hack can be toggled using U. It's made so there's no need to mash the key to gain optimal speed, it automatically mashes and stays around 90% of the gauge. This way, the acceleration is maximized, while it's still possible to make a big burst from 100% to 90%
 
+## Disabling hitbox for markers
+
+Markers can normally be phased through, but they have a hitbox gently pushing the player aside, so the ship is not rendered interecting the marking in multi. But in slow motion, this repel force is strong enough to stop the ship sometimes (because it's not properly adjusted to slow motion). In order to counter that, their hitboxes simply were disabled, and now the ship can freely phase through them.
+
 ## Keys recap
 
 - F9 : record inputs
